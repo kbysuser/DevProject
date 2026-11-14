@@ -7,6 +7,7 @@ pkt.show()
 send(pkt)
 
 
+
 #
 # srpとかsrp1とかはpってつく関数はL2で動く
 # send() L3でパケットを送信
