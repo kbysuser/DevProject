@@ -11,7 +11,7 @@ uname -r
 echo "====CPU ARCHITECTURE===="
 uname -m 
 echo "====SECURITY UPDATES===="
-sudo apt list --upgradable 2> /dev/nul
+sudo apt list --upgradable 2> /dev/null
 
 getent hosts ubuntu.com
 
